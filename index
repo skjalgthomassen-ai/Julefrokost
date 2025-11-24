@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      http-equiv="refresh"
+      content="0; url=https://tinyurl.com/Julefrokost2A"
+    />
+    <script>
+      window.location.href = "https://tinyurl.com/Julefrokost2A?openExternalBrowser=1";
+    </script>
+    <title>Videresender...</title>
+  </head>
+  <body>
+    <p>Videresender til julefrokost-siden...</p>
+  </body>
+</html>
